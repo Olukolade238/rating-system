@@ -7,53 +7,40 @@ body {
     display: grid;
     place-items: center;
     font-family: "Inter", sans-serif;
-    color: white;
+    color: #fff;
 }
-
-/* CONTAINER */
 
 .container {
     width: min(100% - 30px, 1000px);
     margin-inline: auto;
 }
 
-/* DIALOG OVERLAY */
-
+/* DIALOG BOX */
 .dialog-overlay {
     position: fixed;
     inset: 0;
     background-color: rgba(0, 0, 0, 0.75);
-
     display: flex;
     justify-content: center;
     align-items: center;
-
     padding: 20px;
 }
-
-/* DIALOG BOX */
 
 .dialog-box {
     width: 100%;
     max-width: 450px;
-
-    background: #111;
-    border: 1px solid #222;
-
-    padding: 40px 30px;
+    background: #1a1a1a;
+    border: 1px solid #2a2a2a;
+    padding: 50px 35px;
     border-radius: 20px;
-
     text-align: center;
-
     box-shadow: 
         0 10px 40px rgba(0,0,0,0.6),
         0 0 0 1px rgba(255,255,255,0.04);
-
     animation: popup 0.3s ease;
 }
 
 /* TITLE */
-
 .dialog-title {
     font-size: 3rem;
     font-weight: 700;
@@ -76,11 +63,38 @@ body {
 
 .rating-text {
     font-size: 1.8rem;
-    font-weight: 500;
-    color: #cfcfcf;
-
+    font-weight: 400;
+    color: #aaa;
     min-height: 30px;
-    margin-bottom: 30px;
+    margin-bottom: 35px;
+}
+
+/* Star Rating */
+.star-rating {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+ 
+.rating-title {
+    font-size: 30px;
+    font-weight: 600;
+    color: #ccc;
+}
+ 
+.rating-stars {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+}
+ 
+.rating-label {
+    font-size: 1.1rem;
+    font-weight: 500;
+    color: gold;
+    min-height: 2px;
 }
 
 /* BUTTONS */
@@ -108,6 +122,10 @@ body {
 .submit-btn {
     background: gold;
     color: black;
+    padding: 12px 28px;
+    border-radius: 10px;
+    font-size: 1rem;
+    font-weight: 600;
 }
 
 .submit-btn:hover {
@@ -115,28 +133,16 @@ body {
     opacity: 0.9;
 }
 
-/* CANCEL BUTTON */
-
 .cancel-btn {
     background: #222;
     color: white;
     border: 1px solid #444;
+    padding: 12px 28px;
+    border-radius: 10px;
+    font-size: 1rem;
+    font-weight: 600;
 }
 
 .cancel-btn:hover {
     background: #333;
-}
-
-/* ANIMATION */
-
-@keyframes popup {
-    from {
-        opacity: 0;
-        transform: scale(0.9);
-    }
-
-    to {
-        opacity: 1;
-        transform: scale(1);
-    }
 }
