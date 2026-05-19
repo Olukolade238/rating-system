@@ -1,11 +1,11 @@
-import { FaStar } from 'react-icons/fa';
 import { useState } from 'react';
+import Star from "./Star"
 
 function Dialog( {onClose} ) {
     const [rating, setRating] = useState(0);
     const [hover, setHover] = useState(0);
 
-    const LABELS = {
+    const labels = {
         0: '',
         1: 'Terrible',
         2: 'Poor',
@@ -15,8 +15,8 @@ function Dialog( {onClose} ) {
     };
 
     return (
-        <div style={overlayStyle} onClick={onClose} >
-            <div style={boxStyle} onClick={(e) => e.stopPropagation()}>
+        <div onClick={onClose} >
+            <div onClick={(e) => e.stopPropagation()}>
                 <h2>Rate your experience</h2>
                 {[1, 2, 3, 4, 5].map((star) => (
                     <Star
