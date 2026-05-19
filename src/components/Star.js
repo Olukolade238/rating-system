@@ -1,10 +1,12 @@
-import { FaStar } from "react-icons/fa";
+import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
+import { faStar } from "@fortawesome/free-solid-svg-icons";
 
 function Star( { filled, onClick, onHover, onLeave } ) {
     return (
-        <section>
-            <FaStar 
-                size={30}
+        <>
+            <FontAwesomeIcon 
+                icon={faStar}
+                size= "2x"
                 style={{
                     cursor: "pointer",
                     color: filled ? "gold" : "gray",
@@ -13,7 +15,7 @@ function Star( { filled, onClick, onHover, onLeave } ) {
                 onMouseEnter={onHover}
                 onMouseLeave={onLeave}
             />
-        </section>
+        </>
     )
 }
 

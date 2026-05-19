@@ -8,7 +8,7 @@ function StarRating() {
     const labels = ["", "Terrible", "Poor", "Okay", "Good", "Excellent"];
 
     return (
-        <section className="star-rating" >
+        <section className="star-rating">
             <p className="rating-title">How would you rate us?</p>
             <div className="rating-stars">
                 {[1, 2, 3, 4, 5].map((star) => (
@@ -20,10 +20,10 @@ function StarRating() {
                         onLeave={() => setHover(0)}
                     />
                 ))}
-                <p className="rating-label">{labels[hover || rating]}</p>
             </div>
+            <p className="rating-label">{labels[hover || rating]}</p>
         </section>
-    )
-};
+    );
+}
 
 export default StarRating;

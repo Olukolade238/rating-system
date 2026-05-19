@@ -6,9 +6,9 @@ function App() {
     const [isOpen, setIsOpen] = useState(false);  
     return (
       <>
-        <div style={{ textAlign: "center", marginTop: "50px" }}>
+        <div className="app-box">
           <StarRating />
-          <button onClick={() => setIsOpen(true)}> Open Dialog </button>
+          <button className="open-button" onClick={() => setIsOpen(true)}> Open Dialog </button>
           {isOpen && ( <Dialog onClose={() => setIsOpen(false)} /> )}
         </div>
       </>

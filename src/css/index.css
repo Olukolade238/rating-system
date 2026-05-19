@@ -3,146 +3,128 @@
 
 body {
     background-color: #000;
-    min-height: 100svh;
-    display: grid;
-    place-items: center;
-    font-family: "Inter", sans-serif;
-    color: #fff;
-}
-
-.container {
-    width: min(100% - 30px, 1000px);
-    margin-inline: auto;
-}
-
-/* DIALOG BOX */
-.dialog-overlay {
-    position: fixed;
-    inset: 0;
-    background-color: rgba(0, 0, 0, 0.75);
+    min-height: 100vh;
     display: flex;
     justify-content: center;
     align-items: center;
-    padding: 20px;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #fff;
 }
 
-.dialog-box {
-    width: 100%;
-    max-width: 450px;
-    background: #1a1a1a;
-    border: 1px solid #2a2a2a;
-    padding: 50px 35px;
+.app-box {
+    background-color: #111;
+    width: 600px;
+    padding: 40px 30px;
     border-radius: 20px;
     text-align: center;
-    box-shadow: 
-        0 10px 40px rgba(0,0,0,0.6),
-        0 0 0 1px rgba(255,255,255,0.04);
-    animation: popup 0.3s ease;
+    box-shadow: 0 0 25px rgba(255, 215, 0, 0.15);
 }
 
-/* TITLE */
-.dialog-title {
-    font-size: 3rem;
-    font-weight: 700;
-    margin-bottom: 25px;
-    color: #fff;
-}
-
-/* STARS */
-
-.stars-container {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    gap: 12px;
-
-    margin-bottom: 20px;
-}
-
-/* RATING TEXT */
-
-.rating-text {
-    font-size: 1.8rem;
-    font-weight: 400;
-    color: #aaa;
-    min-height: 30px;
-    margin-bottom: 35px;
-}
-
-/* Star Rating */
+/* STAR RATING SECTION */
 .star-rating {
     display: flex;
     flex-direction: column;
     align-items: center;
-    gap: 20px;
 }
- 
+
+/* TITLE */
 .rating-title {
-    font-size: 30px;
-    font-weight: 600;
-    color: #ccc;
+    font-size: 32px;
+    margin-bottom: 25px;
+    font-weight: bold;
+    color: #fff;
 }
- 
+
+/* STARS ROW */
 .rating-stars {
     display: flex;
     justify-content: center;
-    align-items: center;
-    gap: 8px;
+    gap: 12px;
 }
- 
+
+/* LABEL TEXT */
 .rating-label {
-    font-size: 1.1rem;
-    font-weight: 500;
-    color: gold;
-    min-height: 2px;
+    margin-top: 18px;
+    font-size: 20px;
+    color: #fff;
+    margin-bottom: 15px;
+    font-weight: bold;
+    height: 25px;
 }
 
-/* BUTTONS */
-
-.dialog-buttons {
-    display: flex;
-    justify-content: center;
-    gap: 15px;
-}
-
-/* GENERAL BUTTON */
-
-.dialog-buttons button {
-    padding: 12px 24px;
+/* BUTTON */
+.open-button {
+    position: fixed; 
+    bottom: 20px; 
+    right: 20px;  
+    background-color: rgb(18, 58, 235);
+    color: #fff;
+    padding: 12px 25px;
     border-radius: 10px;
-
-    font-size: 1.5rem;
-    font-weight: 600;
-
+    font-size: 16px;
+    font-weight: bold;
     transition: 0.3s ease;
 }
 
-/* SUBMIT BUTTON */
+.open-button:hover {
+    background-color: #fff;
+    color: #000;
+    transform: translateY(2px);
+}
 
-.submit-btn {
-    background: gold;
-    color: black;
-    padding: 12px 28px;
+.cancel-button {
+    background-color: rgb(18, 58, 235);
+    color: #fff;
+    padding: 12px 25px;
     border-radius: 10px;
-    font-size: 1rem;
-    font-weight: 600;
+    font-size: 16px;
+    font-weight: bold;
+    transition: 0.3s ease;
 }
 
-.submit-btn:hover {
-    transform: translateY(-2px);
-    opacity: 0.9;
+.cancel-button:hover {
+    background-color: #fff;
+    color: #000;
 }
 
-.cancel-btn {
-    background: #222;
-    color: white;
-    border: 1px solid #444;
-    padding: 12px 28px;
-    border-radius: 10px;
-    font-size: 1rem;
-    font-weight: 600;
+/* DIALOG */
+.dialog-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: rgba(0,0,0,0.8);
+    display: flex;
+    justify-content: center;
+    align-items: center;
 }
 
-.cancel-btn:hover {
-    background: #333;
+/* DIALOG BOX */
+.dialog-box {
+    background-color: #111;
+    width: 350px;
+    padding: 35px 25px;
+    border-radius: 18px;
+    text-align: center;
+    border: 1px solid #333;
+}
+
+/* DIALOG TITLE */
+.dialog-title {
+    font-size: 28px;
+    margin-bottom: 15px;
+}
+
+/* DIALOG TEXT */
+.rating-text {
+    color: #ccc;
+    margin-bottom: 25px;
+    font-size: 17px;
+}
+
+/* BUTTON AREA */
+.dialog-buttons {
+    display: flex;
+    justify-content: center;
 }
