@@ -1,9 +1,10 @@
 import { FaStar } from "react-icons/fa";
 
-function Star() {
+function Star( { filled, onClick, onHover, onLeave } ) {
     return (
-        <>
-        </>
+        <section>
+
+        </section>
     )
 }
 
