@@ -1,2 +1,142 @@
-@charset 'utf-8';
-@import './reset.css';
+@charset "utf-8";
+@import "./reset.css";
+
+body {
+    background-color: #000;
+    min-height: 100svh;
+    display: grid;
+    place-items: center;
+    font-family: "Inter", sans-serif;
+    color: white;
+}
+
+/* CONTAINER */
+
+.container {
+    width: min(100% - 30px, 1000px);
+    margin-inline: auto;
+}
+
+/* DIALOG OVERLAY */
+
+.dialog-overlay {
+    position: fixed;
+    inset: 0;
+    background-color: rgba(0, 0, 0, 0.75);
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 20px;
+}
+
+/* DIALOG BOX */
+
+.dialog-box {
+    width: 100%;
+    max-width: 450px;
+
+    background: #111;
+    border: 1px solid #222;
+
+    padding: 40px 30px;
+    border-radius: 20px;
+
+    text-align: center;
+
+    box-shadow: 
+        0 10px 40px rgba(0,0,0,0.6),
+        0 0 0 1px rgba(255,255,255,0.04);
+
+    animation: popup 0.3s ease;
+}
+
+/* TITLE */
+
+.dialog-title {
+    font-size: 3rem;
+    font-weight: 700;
+    margin-bottom: 25px;
+    color: #fff;
+}
+
+/* STARS */
+
+.stars-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+
+    margin-bottom: 20px;
+}
+
+/* RATING TEXT */
+
+.rating-text {
+    font-size: 1.8rem;
+    font-weight: 500;
+    color: #cfcfcf;
+
+    min-height: 30px;
+    margin-bottom: 30px;
+}
+
+/* BUTTONS */
+
+.dialog-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+
+/* GENERAL BUTTON */
+
+.dialog-buttons button {
+    padding: 12px 24px;
+    border-radius: 10px;
+
+    font-size: 1.5rem;
+    font-weight: 600;
+
+    transition: 0.3s ease;
+}
+
+/* SUBMIT BUTTON */
+
+.submit-btn {
+    background: gold;
+    color: black;
+}
+
+.submit-btn:hover {
+    transform: translateY(-2px);
+    opacity: 0.9;
+}
+
+/* CANCEL BUTTON */
+
+.cancel-btn {
+    background: #222;
+    color: white;
+    border: 1px solid #444;
+}
+
+.cancel-btn:hover {
+    background: #333;
+}
+
+/* ANIMATION */
+
+@keyframes popup {
+    from {
+        opacity: 0;
+        transform: scale(0.9);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}

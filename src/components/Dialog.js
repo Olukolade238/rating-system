@@ -1,37 +1,13 @@
-import { useState } from 'react';
-import Star from "./Star"
-
 function Dialog( {onClose} ) {
-    const [rating, setRating] = useState(0);
-    const [hover, setHover] = useState(0);
-
-    const labels = {
-        0: '',
-        1: 'Terrible',
-        2: 'Poor',
-        3: 'Okay',
-        4: 'Very good',
-        5: 'Excellent',
-    };
-
     return (
-        <div onClick={onClose} >
-            <div onClick={(e) => e.stopPropagation()}>
-                <h2>Rate your experience</h2>
-                {[1, 2, 3, 4, 5].map((star) => (
-                    <Star
-                        key={star}
-                        filled={star <= (hover || rating)}
-                        onClick={() => setRating(star)}
-                        onHover={() => setHover(star)} 
-                        onLeave={() => setHover(0)}
-                    />
-                ))}
+        <div className="dialog-overlay" onClick={onClose}>
+            <div className="dialog-box" onClick={(e) => e.stopPropagation()}>
+                <h2 className="dialog-title">Thank you for rating!</h2>
+                <p className="rating-text">We appreciate your feedback.</p>
 
-                <p>{labels[hover || rating]}</p>
-
-                <button onClick={() => alert("Submitted!")}> Submit </button>
-                <button onClick={onClose}> Cancel </button>
+                <div className="dialog-buttons">
+                    <button className="cancel-btn" onClick={onClose}> Close </button>
+                </div>
             </div>
         </div>
     );
