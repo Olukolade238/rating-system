@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/rating-system/static/css/main.356d64f6.css",
+    "main.js": "/rating-system/static/js/main.f9e6c6e3.js",
+    "index.html": "/rating-system/index.html",
+    "main.356d64f6.css.map": "/rating-system/static/css/main.356d64f6.css.map",
+    "main.f9e6c6e3.js.map": "/rating-system/static/js/main.f9e6c6e3.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.356d64f6.css",
+    "static/js/main.f9e6c6e3.js"
+  ]
+}
